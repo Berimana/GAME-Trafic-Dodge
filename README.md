@@ -31,12 +31,3 @@ menus → (f) nice car drawings, effects and difficulty.
 - **Game feel.** Tilting the car, haptics, shake and flash cost a few lines and make the
   game feel 10× better. Try removing them to see the difference.
 
-## Exercises (easy → hard)
-1. Change the tuning numbers at the top of `GameScene` (speed, lanes, spawn rate). Try 4 lanes.
-2. Use **swipes** instead of taps (`UISwipeGestureRecognizer` added in `didMove`).
-3. Add coins to collect in free lanes (a new physics category!).
-4. "Near miss" bonus: +2 points when you pass a car in the next lane very closely.
-5. Add sounds: engine loop and crash (`SKAudioNode`, `SKAction.playSoundFileNamed`).
-6. Replace the drawn cars with images from an asset pack (`SKSpriteNode(imageNamed:)`).
-7. A pause button, and pausing automatically when the app goes to background (`scenePhase`).
-8. Add Game Center leaderboards.
